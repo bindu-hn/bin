@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bindu H N – Computer Science & Engineering Student | Aspiring Software Developer. Portfolio showcasing projects, skills, and achievements." />
+  <title>Bindu H N | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Home">
+        <span class="logo-bracket">&lt;</span>Bindu<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="navMenu" class="nav-menu" role="navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about"        class="nav-link">About</a></li>
+          <li><a href="#projects"     class="nav-link">Projects</a></li>
+          <li><a href="#skills"       class="nav-link">Skills</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="./resume.pdf" download class="nav-link" aria-label="Download resume PDF">Resume</a></li>
+          <li><a href="#contact"      class="nav-link">Contact</a></li>
+        </ul>
+        <!-- Resume button — downloads resume.pdf directly -->
+        <!-- FILE: place your resume.pdf in the portfolio root folder (same level as index.html) -->
+        <a
+          href="./resume.pdf"
+          download
+          class="btn btn-primary btn-sm"
+          aria-label="Download resume PDF"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Resume
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════ HERO ═══════════════════════ -->
+    <section id="hero" class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-bg-gradient" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+
+        <!-- Left: copy -->
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for opportunities
+          </div>
+
+          <h1 class="hero-name">
+            Hi, I'm <span class="highlight">Bindu H N</span>
+          </h1>
+
+          <p class="hero-title">Computer Science &amp; Engineering Student<br class="title-break"> <span class="hero-title-accent">| Aspiring Software Developer</span></p>
+
+          <p class="hero-description">
+            Passionate about foundational programming, creative problem&#8209;solving, and building practical web &amp; software applications. Currently exploring Java, Python, and Web Development while turning ideas into clean, working code.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <!-- Resume button — downloads resume.pdf directly -->
+            <a
+              href="./resume.pdf"
+              download
+              class="btn btn-ghost"
+              aria-label="Download resume PDF"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Resume
+            </a>
+          </div>
+
+          <div class="hero-social">
+            <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              GitHub
+            </a>
+            <a href="https://linkedin.com/in/bindu-h-n" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: portrait photo -->
+        <div class="hero-photo-wrap" aria-hidden="false">
+          <div class="hero-photo-frame">
+            <img
+              src="./images/profile.jpg"
+              alt="Bindu H N — Computer Science and Engineering student"
+              class="hero-photo"
+              id="heroPhoto"
+              width="400"
+              height="500"
+              loading="eager"
+              decoding="async"
+            />
+            <!-- Fallback shown by JS if image fails to load -->
+            <div class="hero-photo-fallback" id="heroPhotoFallback" aria-hidden="true">
+              <span class="photo-initials">BH</span>
+              <span class="photo-fallback-hint">Add&nbsp;images/profile.jpg</span>
+            </div>
+          </div>
+          <!-- Decorative accent blobs -->
+          <div class="photo-blob photo-blob-1" aria-hidden="true"></div>
+          <div class="photo-blob photo-blob-2" aria-hidden="true"></div>
+        </div>
+
+      </div><!-- /hero-layout -->
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ ABOUT & EDUCATION ═══════════════════════ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">01. About</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <!-- Small circular avatar — mirrors hero photo -->
+            <div class="about-avatar-row">
+              <div class="about-avatar">
+                <img
+                  src="./images/profile.jpg"
+                  alt="Bindu H N"
+                  class="about-avatar-img"
+                  id="aboutAvatar"
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="about-avatar-fallback" id="aboutAvatarFallback" aria-hidden="true">BH</div>
+              </div>
+              <div>
+                <p class="about-avatar-name">Bindu H N</p>
+                <p class="about-avatar-sub">CSE Undergraduate · Shivamogga, KA</p>
+              </div>
+            </div>
+            <p>
+              I'm a Computer Science &amp; Engineering undergraduate building strong foundations in programming, algorithms, and practical software development. My work spans Java, Python, C, and HTML — always focused on writing clean code that solves real problems.
+            </p>
+            <p>
+              I enjoy the full cycle of a project: understanding a problem, designing a solution, and shipping something that works. The <strong>Smart India Hackathon</strong> gave me a taste of collaborative, high-pressure problem-solving — and I want more of that.
+            </p>
+            <p>
+              When I'm not coding, I'm exploring how technology can be applied to practical, everyday challenges — from agricultural health monitoring to streamlined transportation systems.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-number">2+</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">7.3</span>
+                <span class="stat-label">CGPA / 10</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">SIH</span>
+                <span class="stat-label">Hackathon Participant</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-education">
+            <h3 class="subsection-title">Education</h3>
+            <div class="edu-card">
+              <div class="edu-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="edu-body">
+                <span class="edu-degree">B.E. / B.Tech – Computer Science &amp; Engineering</span>
+                <span class="edu-institute">PES Institute of Technology and Management, Shivamogga</span>
+                <span class="edu-univ">Visvesvaraya Technological University (VTU)</span>
+                <div class="edu-meta">
+                  <span class="edu-badge edu-badge-year">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    Aug 2025 – Jun 2029 (Expected)
+                  </span>
+                  <span class="edu-badge edu-badge-cgpa">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    CGPA: 7.3 / 10
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">02. Projects</span>
+          <h2 class="section-title">What I've Built</h2>
+          <p class="section-subtitle">A selection of projects built from scratch, applying core CS concepts to real-world problems.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: Cab Booking -->
+          <article class="project-card">
+            <div class="project-card-header">
+              <div class="project-icon project-icon-blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code on GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View architecture notes">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Cab Booking System</h3>
+            <p class="project-description">
+              A Java-based application to manage ride reservations, trip scheduling, and fare calculation. Structured around clean OOP principles — separate classes for Customer, Driver, and Booking workflows, with encapsulation and inheritance keeping the codebase modular.
+            </p>
+            <ul class="project-highlights">
+              <li>Object-oriented design with well-defined class hierarchies</li>
+              <li>Fare calculation engine with dynamic pricing logic</li>
+              <li>Booking workflow from request to ride completion</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">Console App</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Agri Pulse -->
+          <article class="project-card project-card-featured">
+            <div class="project-featured-label">2026</div>
+            <div class="project-card-header">
+              <div class="project-icon project-icon-green" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"/><path d="M12 6v6l4 2"/><path d="M12 2C6.5 11 4 15.5 4 18c0 2.21 1.79 4 4 4s4-1.79 4-4"/><path d="M12 2c5.5 9 8 13.5 8 16a4 4 0 0 1-8 0"/></svg>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code on GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View live demo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Agri Pulse</h3>
+            <p class="project-description">
+              A web-based application for identifying diseases in plant leaves and supporting early agricultural health monitoring. Features a clean, accessible HTML UI that presents leaf disease information clearly — built with farmers and non-technical users in mind.
+            </p>
+            <ul class="project-highlights">
+              <li>Disease identification interface for plant health monitoring</li>
+              <li>Accessible, mobile-friendly web UI with clear information hierarchy</li>
+              <li>Focused on early-stage agricultural intervention</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">AgriTech</span>
+              <span class="tag">Web UI</span>
+            </div>
+          </article>
+
+          <!-- Placeholder card -->
+          <article class="project-card project-card-placeholder" aria-label="Upcoming project placeholder">
+            <div class="placeholder-inner">
+              <div class="placeholder-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </div>
+              <p class="placeholder-text">Next Project</p>
+              <p class="placeholder-subtext">Something new is in the works&hellip;</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">03. Skills</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">The tools and technologies I work with.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <div class="skill-group-icon skill-icon-purple" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-icon skill-java" aria-hidden="true">J</div>
+                <div class="skill-item-body">
+                  <span class="skill-name">Java</span>
+                  <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Java proficiency: intermediate to advanced">
+                    <div class="skill-fill" style="--w: 80%"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-icon skill-python" aria-hidden="true">Py</div>
+                <div class="skill-item-body">
+                  <span class="skill-name">Python</span>
+                  <div class="skill-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency: intermediate">
+                    <div class="skill-fill" style="--w: 65%"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-icon skill-c" aria-hidden="true">C</div>
+                <div class="skill-item-body">
+                  <span class="skill-name">C</span>
+                  <div class="skill-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="C proficiency: intermediate">
+                    <div class="skill-fill" style="--w: 70%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <div class="skill-group-icon skill-icon-orange" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+              </div>
+              <h3>Web Technologies</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-icon skill-html" aria-hidden="true">H</div>
+                <div class="skill-item-body">
+                  <span class="skill-name">HTML</span>
+                  <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="HTML proficiency: intermediate to advanced">
+                    <div class="skill-fill" style="--w: 75%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <div class="skill-group-icon skill-icon-blue" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+              </div>
+              <h3>Core CS Concepts</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item skill-item-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                <span>Data Structures &amp; Algorithms</span>
+              </div>
+              <div class="skill-item skill-item-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <span>Problem Solving</span>
+              </div>
+              <div class="skill-item skill-item-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Object-Oriented Programming</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <div class="skill-group-icon skill-icon-green" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </div>
+              <h3>Developer Platforms</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item skill-item-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                <span>GitHub</span>
+              </div>
+              <div class="skill-item skill-item-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>VS Code</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ ACHIEVEMENTS ═══════════════════════ -->
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">04. Achievements</span>
+          <h2 class="section-title">Achievements &amp; Activities</h2>
+        </div>
+
+        <div class="achievements-list">
+          <div class="achievement-card">
+            <div class="achievement-left">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+            </div>
+            <div class="achievement-body">
+              <div class="achievement-header-row">
+                <h3 class="achievement-title">Smart India Hackathon (SIH)</h3>
+                <span class="achievement-badge">National Level</span>
+              </div>
+              <p class="achievement-description">
+                Participated in India's largest national hackathon organized by the Government of India, collaborating on innovative problem-solving and software prototyping under real-world constraints. The experience sharpened skills in rapid prototyping, teamwork under pressure, and translating ideas into working solutions within tight deadlines.
+              </p>
+              <div class="achievement-tags">
+                <span class="tag tag-sm">Hackathon</span>
+                <span class="tag tag-sm">Teamwork</span>
+                <span class="tag tag-sm">Prototyping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Currently Learning -->
+        <div class="learning-section">
+          <h3 class="subsection-title">Currently Exploring</h3>
+          <div class="learning-chips">
+            <span class="learning-chip">
+              <span class="chip-dot chip-dot-active"></span>
+              Full-Stack Web Development
+            </span>
+            <span class="learning-chip">
+              <span class="chip-dot chip-dot-active"></span>
+              Python for Data Science
+            </span>
+            <span class="learning-chip">
+              <span class="chip-dot chip-dot-active"></span>
+              Competitive Programming
+            </span>
+            <span class="learning-chip">
+              <span class="chip-dot chip-dot-active"></span>
+              Open Source Contributions
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ RESUME ═══════════════════════ -->
+    <section id="resume" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">05. Resume</span>
+          <h2 class="section-title">My Resume</h2>
+          <p class="section-subtitle">A snapshot of my education, skills, and projects — open the full resume view below.</p>
+        </div>
+
+        <!-- Resume card teaser -->
+        <div class="resume-teaser">
+          <div class="resume-teaser-left">
+
+            <!-- Mini header -->
+            <div class="res-mini-header">
+              <div class="res-mini-name">Bindu H N</div>
+              <div class="res-mini-title">Computer Science &amp; Engineering Student · Aspiring Software Developer</div>
+              <div class="res-mini-links">
+                <span class="res-mini-link">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                  github.com/bindu-hn
+                </span>
+                <span class="res-mini-link">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  linkedin.com/in/bindu-h-n
+                </span>
+                <span class="res-mini-link">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  binduhnbinduhn2007@gmail.com
+                </span>
+                <span class="res-mini-link">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Shivamogga, Karnataka, India
+                </span>
+              </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="res-block">
+              <h4 class="res-block-title">Summary</h4>
+              <p class="res-block-text">Computer Science &amp; Engineering undergraduate at PES Institute of Technology and Management (VTU) building strong foundations in programming and practical software development. Proficient in Java, Python, C, and HTML. Demonstrated collaborative problem-solving through the Smart India Hackathon.</p>
+            </div>
+
+            <!-- Skills strip -->
+            <div class="res-block">
+              <h4 class="res-block-title">Technical Skills</h4>
+              <div class="res-skill-groups">
+                <div class="res-skill-row">
+                  <span class="res-skill-cat">Languages</span>
+                  <div class="res-tags"><span class="tag tag-sm">Java</span><span class="tag tag-sm">Python</span><span class="tag tag-sm">C</span></div>
+                </div>
+                <div class="res-skill-row">
+                  <span class="res-skill-cat">Web</span>
+                  <div class="res-tags"><span class="tag tag-sm">HTML</span></div>
+                </div>
+                <div class="res-skill-row">
+                  <span class="res-skill-cat">Core CS</span>
+                  <div class="res-tags"><span class="tag tag-sm">DSA</span><span class="tag tag-sm">OOP</span><span class="tag tag-sm">Problem Solving</span></div>
+                </div>
+                <div class="res-skill-row">
+                  <span class="res-skill-cat">Tools</span>
+                  <div class="res-tags"><span class="tag tag-sm">GitHub</span><span class="tag tag-sm">VS Code</span></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="resume-teaser-right">
+
+            <!-- Education -->
+            <div class="res-block">
+              <h4 class="res-block-title">Education</h4>
+              <div class="res-entry">
+                <div class="res-entry-top">
+                  <span class="res-entry-role">B.E. / B.Tech – Computer Science &amp; Engineering</span>
+                  <span class="res-entry-date">Aug 2025 – Jun 2029</span>
+                </div>
+                <div class="res-entry-org">PES Institute of Technology and Management, Shivamogga</div>
+                <div class="res-entry-sub">Visvesvaraya Technological University (VTU) · CGPA: 7.3 / 10</div>
+              </div>
+            </div>
+
+            <!-- Projects -->
+            <div class="res-block">
+              <h4 class="res-block-title">Projects</h4>
+              <div class="res-entry">
+                <div class="res-entry-top">
+                  <span class="res-entry-role">Cab Booking System</span>
+                  <span class="res-entry-date">Java · OOP</span>
+                </div>
+                <ul class="res-bullets">
+                  <li>Designed class hierarchies for Customer, Driver, and Booking entities using encapsulation and inheritance.</li>
+                  <li>Implemented dynamic fare calculation engine and end-to-end booking workflow.</li>
+                </ul>
+              </div>
+              <div class="res-entry">
+                <div class="res-entry-top">
+                  <span class="res-entry-role">Agri Pulse — Plant Leaf Disease Identification</span>
+                  <span class="res-entry-date">HTML · 2026</span>
+                </div>
+                <ul class="res-bullets">
+                  <li>Built an accessible web UI for identifying plant leaf diseases to support early agricultural health monitoring.</li>
+                  <li>Designed clear information hierarchy for use by non-technical farmers.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="res-block">
+              <h4 class="res-block-title">Achievements</h4>
+              <div class="res-entry">
+                <div class="res-entry-top">
+                  <span class="res-entry-role">Smart India Hackathon (SIH) — Participant</span>
+                  <span class="res-entry-date">National Level</span>
+                </div>
+                <ul class="res-bullets">
+                  <li>Collaborated on rapid software prototyping under real-world constraints with cross-functional team.</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div><!-- /resume-teaser -->
+
+        <!-- Resume CTA — downloads resume.pdf directly -->
+        <div class="resume-ctas">
+          <a
+            href="./resume.pdf"
+            download
+            class="btn btn-primary"
+            aria-label="Download resume PDF"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Resume
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">06. Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">I'm open to opportunities, collaborations, and conversations. Drop me a message.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 class="subsection-title">Contact Details</h3>
+
+            <ul class="contact-items">
+              <li class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Shivamogga, Karnataka, India</span>
+                </div>
+              </li>
+              <li class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:binduhnbinduhn2007@gmail.com" class="contact-value contact-link">binduhnbinduhn2007@gmail.com</a>
+                </div>
+              </li>
+              <li class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+919686503264" class="contact-value contact-link">+91-9686503264</a>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-socials">
+              <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer" class="contact-social-btn" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                GitHub
+              </a>
+              <a href="https://linkedin.com/in/bindu-h-n" target="_blank" rel="noopener noreferrer" class="contact-social-btn" aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap">
+            <form id="contactForm" class="contact-form" novalidate aria-label="Contact form">
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <div>
+                  <strong>Message sent!</strong>
+                  <p>Thanks for reaching out. I'll get back to you soon.</p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Your Name <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Jane Smith"
+                    autocomplete="name"
+                    required
+                    aria-required="true"
+                    aria-describedby="nameError"
+                  />
+                  <span class="form-error" id="nameError" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-input"
+                    placeholder="jane@example.com"
+                    autocomplete="email"
+                    required
+                    aria-required="true"
+                    aria-describedby="emailError"
+                  />
+                  <span class="form-error" id="emailError" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="Opportunity / Collaboration / Just saying hi"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-input form-textarea"
+                  placeholder="Tell me about the project, opportunity, or question…"
+                  rows="5"
+                  required
+                  aria-required="true"
+                  aria-describedby="messageError"
+                ></textarea>
+                <span class="form-error" id="messageError" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span class="btn-text">Send Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ RESUME DRAWER ═══════════════════════ -->
+  <!-- Overlay -->
+  <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
+
+  <!-- Drawer panel -->
+  <aside
+    id="resumeDrawer"
+    class="resume-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Bindu H N — Full Resume"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <!-- Drawer header -->
+    <div class="drawer-header">
+      <div class="drawer-header-left">
+        <div class="drawer-title-block">
+          <span class="drawer-title">Resume</span>
+          <span class="drawer-subtitle">Bindu H N — Computer Science &amp; Engineering</span>
+        </div>
+      </div>
+      <div class="drawer-header-right">
+        <!-- Print resume -->
+        <button class="drawer-action-btn" id="resumePrintBtn" aria-label="Print resume">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print
+        </button>
+        <!-- Close -->
+        <button class="drawer-close" id="resumeDrawerClose" aria-label="Close resume">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scrollable resume body -->
+    <div class="drawer-body" id="drawerBody">
+      <article class="resume-doc" id="resumeDoc">
+
+        <!-- ── Resume Header ── -->
+        <header class="rdoc-header">
+          <div class="rdoc-name-block">
+            <h2 class="rdoc-name">Bindu H N</h2>
+            <p class="rdoc-role">Computer Science &amp; Engineering Student &nbsp;·&nbsp; Aspiring Software Developer</p>
+          </div>
+          <ul class="rdoc-contacts" aria-label="Contact information">
+            <li>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:binduhnbinduhn2007@gmail.com">binduhnbinduhn2007@gmail.com</a>
+            </li>
+            <li>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Shivamogga, Karnataka, India
+            </li>
+            <li>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer">github.com/bindu-hn</a>
+            </li>
+            <li>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <a href="https://linkedin.com/in/bindu-h-n" target="_blank" rel="noopener noreferrer">linkedin.com/in/bindu-h-n</a>
+            </li>
+          </ul>
+        </header>
+
+        <!-- ── Summary ── -->
+        <section class="rdoc-section" aria-labelledby="rs-summary">
+          <h3 class="rdoc-section-title" id="rs-summary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Summary
+          </h3>
+          <p class="rdoc-para">
+            Computer Science &amp; Engineering undergraduate at PES Institute of Technology and Management (Visvesvaraya Technological University, CGPA 7.3/10) with strong foundations in object-oriented programming, algorithms, and practical web development. Builds clean, modular software in Java, Python, and C, and has shipped web applications in HTML. Demonstrated collaborative problem-solving under pressure through national-level participation in the Smart India Hackathon.
+          </p>
+        </section>
+
+        <!-- ── Technical Skills ── -->
+        <section class="rdoc-section" aria-labelledby="rs-skills">
+          <h3 class="rdoc-section-title" id="rs-skills">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Technical Skills
+          </h3>
+          <dl class="rdoc-skills-list">
+            <div class="rdoc-skill-row">
+              <dt>Languages</dt>
+              <dd>Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; C</dd>
+            </div>
+            <div class="rdoc-skill-row">
+              <dt>Web Technologies</dt>
+              <dd>HTML</dd>
+            </div>
+            <div class="rdoc-skill-row">
+              <dt>Core CS</dt>
+              <dd>Data Structures &amp; Algorithms &nbsp;·&nbsp; Object-Oriented Programming &nbsp;·&nbsp; Problem Solving</dd>
+            </div>
+            <div class="rdoc-skill-row">
+              <dt>Developer Tools</dt>
+              <dd>Git &amp; GitHub &nbsp;·&nbsp; VS Code</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- ── Education ── -->
+        <section class="rdoc-section" aria-labelledby="rs-education">
+          <h3 class="rdoc-section-title" id="rs-education">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            Education
+          </h3>
+          <div class="rdoc-entry">
+            <div class="rdoc-entry-row">
+              <div class="rdoc-entry-left">
+                <span class="rdoc-entry-title">B.E. / B.Tech — Computer Science &amp; Engineering</span>
+                <span class="rdoc-entry-org">PES Institute of Technology and Management, Shivamogga</span>
+                <span class="rdoc-entry-sub">Visvesvaraya Technological University (VTU)</span>
+              </div>
+              <div class="rdoc-entry-right">
+                <span class="rdoc-entry-date">Aug 2025 – Jun 2029</span>
+                <span class="rdoc-entry-meta">CGPA: 7.3 / 10</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Projects ── -->
+        <section class="rdoc-section" aria-labelledby="rs-projects">
+          <h3 class="rdoc-section-title" id="rs-projects">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+            Projects
+          </h3>
+
+          <div class="rdoc-entry">
+            <div class="rdoc-entry-row">
+              <div class="rdoc-entry-left">
+                <span class="rdoc-entry-title">
+                  Cab Booking System
+                  <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer" class="rdoc-link" aria-label="GitHub repository">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </span>
+                <span class="rdoc-entry-sub">Java · Object-Oriented Programming</span>
+              </div>
+              <div class="rdoc-entry-right">
+                <span class="rdoc-entry-date">2025 – 2026</span>
+              </div>
+            </div>
+            <ul class="rdoc-bullets">
+              <li>Architected a modular Java application with separate class hierarchies for <strong>Customer</strong>, <strong>Driver</strong>, and <strong>Booking</strong> entities, applying encapsulation and inheritance to enforce separation of concerns.</li>
+              <li>Implemented a dynamic fare calculation engine supporting variable pricing logic and an end-to-end booking workflow from ride request through confirmation and completion.</li>
+              <li>Applied core OOP principles (abstraction, polymorphism) to make the system extensible for future feature additions.</li>
+            </ul>
+          </div>
+
+          <div class="rdoc-entry">
+            <div class="rdoc-entry-row">
+              <div class="rdoc-entry-left">
+                <span class="rdoc-entry-title">
+                  Agri Pulse — Plant Leaf Disease Identification App
+                  <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer" class="rdoc-link" aria-label="GitHub repository">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </span>
+                <span class="rdoc-entry-sub">HTML · AgriTech · Web UI</span>
+              </div>
+              <div class="rdoc-entry-right">
+                <span class="rdoc-entry-date">2026</span>
+              </div>
+            </div>
+            <ul class="rdoc-bullets">
+              <li>Developed a web-based tool to help farmers identify plant leaf diseases early, presenting disease data through a clean, accessible HTML interface optimised for non-technical end users.</li>
+              <li>Designed a clear information hierarchy and mobile-friendly layout to maximise usability in low-connectivity agricultural environments.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ── Achievements ── -->
+        <section class="rdoc-section" aria-labelledby="rs-achievements">
+          <h3 class="rdoc-section-title" id="rs-achievements">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            Achievements &amp; Activities
+          </h3>
+
+          <div class="rdoc-entry">
+            <div class="rdoc-entry-row">
+              <div class="rdoc-entry-left">
+                <span class="rdoc-entry-title">Smart India Hackathon (SIH) — Participant</span>
+                <span class="rdoc-entry-sub">Government of India National-Level Hackathon</span>
+              </div>
+              <div class="rdoc-entry-right">
+                <span class="rdoc-entry-date">2025</span>
+              </div>
+            </div>
+            <ul class="rdoc-bullets">
+              <li>Collaborated with a cross-functional team to design and prototype software solutions under real-world time constraints at India's largest national hackathon.</li>
+              <li>Strengthened rapid prototyping, teamwork under pressure, and translating problem statements into working software demonstrations.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ── Currently Exploring ── -->
+        <section class="rdoc-section" aria-labelledby="rs-learning">
+          <h3 class="rdoc-section-title" id="rs-learning">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Currently Exploring
+          </h3>
+          <div class="rdoc-chips">
+            <span class="rdoc-chip">Full-Stack Web Development</span>
+            <span class="rdoc-chip">Python for Data Science</span>
+            <span class="rdoc-chip">Competitive Programming</span>
+            <span class="rdoc-chip">Open Source Contributions</span>
+          </div>
+        </section>
+
+      </article>
+    </div><!-- /drawer-body -->
+  </aside>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a href="#hero" class="nav-logo footer-logo" aria-label="Back to top">
+          <span class="logo-bracket">&lt;</span>Bindu<span class="logo-bracket">/&gt;</span>
+        </a>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="./resume.pdf" download aria-label="Download resume PDF">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-social">
+          <a href="https://github.com/bindu-hn" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/bindu-h-n" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Designed &amp; built by <strong>Bindu H N</strong> &mdash; Shivamogga, Karnataka, India</p>
+        <p class="footer-copy">&copy; <span id="year"></span> Bindu H N. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
